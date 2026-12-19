@@ -1,0 +1,21 @@
+# .NET / WPF build outputs
+bin/
+obj/
+publish/
+publish-new/
+*.user
+*.suo
+*.pdb
+
+# Visual Studio / IDE
+.vs/
+.vscode/
+
+# Compiled installer binaries (upload via GitHub Releases)
+installer/*.exe
+
+# User runtime data (never commit)
+library.json
+config.json
+auto-backup.json
+WebView2/
